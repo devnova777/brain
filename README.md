@@ -14,4 +14,4 @@ create a dev Branch and pull into Master as a Release branch
 Documentation. Docstrings and a project overview landing page that discusses the Mods.
 
 
-Please let me know what you think: ward.joshua92@yahoo.com
+Please let me know what you think: devnova0821@gmail.com
